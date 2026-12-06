@@ -1,4 +1,4 @@
-# Forge X663 — Infinix Note 11 X663 GSI Fixes
+# Forge X663 — Infinix Note 11 X663 GSI & BPF Fixes
 
 > Firmware-aware GSI installation guidance and Wi-Fi, mobile-data, and MediaTek BPF boot-patch troubleshooting for the Infinix Note 11 (X663).
 

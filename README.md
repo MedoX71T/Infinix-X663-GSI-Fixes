@@ -1,6 +1,6 @@
 <div align="center">
 
-# Infinix Note 11 X663 GSI Fixes
+# Infinix Note 11 X663 GSI & BPF Fixes
 
 > **Forge X663 — Beyond the factory build.**
 
