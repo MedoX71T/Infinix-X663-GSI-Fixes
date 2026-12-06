@@ -1,19 +1,25 @@
-<div align=center>
-  
-# Forge X663
-  
-> ### What the phone manufacturer didn't want
+<div align="center">
+
+# Infinix Note 11 X663 GSI Fixes
+
+> **Forge X663 — Beyond the factory build.**
 
 [![Device: X663](.github/badges/device.svg)](#match-your-stock-firmware-before-downloading) [![GSI installation guide](.github/badges/gsi.svg)](docs/INSTALLATION.md) [![BPFv2 release](.github/badges/release.svg)](https://github.com/MedoX71T/Infinix-X663-GSI-Fixes/releases/tag/BPFv2) [![MIT repository license](.github/badges/license.svg)](LICENSE)
 
-![Forge X663: GSI installation and network fixes for Infinix Note 11](.github/forge-x663.svg)
+![Forge X663: GSI installation and Wi-Fi, mobile-data, and BPF networking fixes for Infinix Note 11 X663](.github/forge-x663.svg)
 </div>
 
-Install an alternative Android system, called a **Generic System Image (GSI)**, on your **Infinix Note 11 (X663)**. Prepare the matching boot patch to address Wi-Fi and mobile-data problems.
+This repository is a practical **Android GSI installation and networking-fix guide for the Infinix Note 11 (X663)**. It explains how to install a **Generic System Image (GSI)**, match the phone’s original stock firmware, and prepare the firmware-specific boot patch used to investigate **Wi-Fi and mobile-data problems** on supported setups.
 
-A GSI replaces Android’s system image. Stock firmware is the manufacturer’s original software package; match its full build number before choosing a patch file.
+It is written for X663 owners who are searching for terms such as **Infinix Note 11 GSI**, **X663 Android GSI**, **Wi-Fi connected but no internet**, **mobile data not working after installing a GSI**, **MediaTek BPF fix**, or **BPF boot patch**.
 
-**[Read the 22-step installation guide](docs/INSTALLATION.md)** · [Download and verify the images](forge-ready/README.md) · [Troubleshoot a problem](docs/TROUBLESHOOTING.md)
+**[Start the 22-step GSI installation guide](docs/INSTALLATION.md)** · [Download and verify official images](forge-ready/README.md) · [Troubleshoot a problem](docs/TROUBLESHOOTING.md)
+
+## Is this repository for you?
+
+Use this repository if you own an **Infinix Note 11 X663** and want to replace the stock Android system with a compatible GSI, or if a GSI already boots but Wi-Fi or mobile data does not work as expected. The guides assume that you can download files, use a Windows, Linux, or macOS computer, and follow ADB/fastboot commands carefully.
+
+This is not a universal Android flashing guide. The supplied images are tied to the documented stock-firmware build, and a successful boot does not prove that every GSI, carrier feature, camera, hotspot, call, or other device function is supported.
 
 ## X663 GSI screenshots
 
@@ -21,10 +27,8 @@ See the Android 15 and Android 16 setup examples below. Open the [original devic
 
 <picture>
   <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/MedoX71T/Infinix-X663-GSI-Fixes/main/.github/x663-proof-mobile.png">
-  <img src="https://raw.githubusercontent.com/MedoX71T/Infinix-X663-GSI-Fixes/main/.github/x663-proof-desktop.png" alt="Four original X663 screenshots showing Android 15 and Android 16 examples">
+  <img src="https://raw.githubusercontent.com/MedoX71T/Infinix-X663-GSI-Fixes/main/.github/x663-proof-desktop.png" alt="Four original Infinix Note 11 X663 screenshots showing Android 15 and Android 16 examples">
 </picture>
-
-
 
 > [!WARNING]
 > Unlocking the bootloader and factory reset erase your data. Match your full original stock-firmware build before using a pre-patched image. Keep matching stock recovery files; the included stock boot image is not a complete recovery kit.
@@ -50,9 +54,9 @@ Match your full original stock build with this value before using the supplied i
 
 Stock firmware is the manufacturer’s original Android software package. Find its complete build in **Settings → My Phone / About phone → Build number** before replacing Android. Compare the whole string, not only the device name, `V402`, or Android version.
 
-- **Exact match**: use the supplied files only with the matching device and documented workflow
-- **Different or unknown build**: do not flash these pre-patched images; identify the stock firmware and use your own supported images
-- **GSI already installed**: its Android build number does not identify the original stock firmware
+- **Exact match:** use the supplied files only with the matching device and documented workflow.
+- **Different or unknown build:** do not flash these pre-patched images; identify the stock firmware and use your own supported images.
+- **GSI already installed:** its Android build number does not identify the original stock firmware.
 
 Find your matching stock package on [FirmwareFile’s Infinix Note 11 X663 page](https://firmwarefile.com/infinix-note-11-x663/). Check its build and source before using it; FirmwareFile is not Infinix’s official support service.
 
@@ -68,15 +72,16 @@ An image is a software file for one storage area of the phone, not a photograph.
 
 Berkeley Packet Filter (BPF) is part of Android’s networking stack. The [upstream BPF patcher](https://github.com/R0rt1z2/mtk-bpf-patcher) addresses a MediaTek kernel bug; it does not add arbitrary missing kernel features. LK warning removal does not repair networking, relock the bootloader, or restore verified boot.
 
-## Download the existing images
+## Official images and verification
 
-Keep the original filenames and check the [SHA-256 checksums](forge-ready/SHA256SUMS) after downloading:
+Keep the original filenames and check the [SHA-256 checksums](forge-ready/SHA256SUMS) after downloading. These are the official artifacts currently documented by this repository:
 
-| File | Size in bytes |
-| --- | ---: |
-| [patched_boot_bpf_fix.img](forge-ready/patched_boot_bpf_fix.img?raw=true) | 33,554,432 |
-| [lk-patched.img](forge-ready/lk-patched.img?raw=true) | 1,167,792 |
-| [stock_boot.img](forge-ready/stock_boot.img?raw=true) | 33,554,432 |
+| File | Purpose | Size in bytes |
+| --- | --- | ---: |
+| [patched_boot_bpf_fix.img](forge-ready/patched_boot_bpf_fix.img?raw=true) | Boot-image patch for GSI Wi-Fi/mobile-data problems | 33,554,432 |
+| [lk-patched.img](forge-ready/lk-patched.img?raw=true) | Optional unlock-warning patch | 1,167,792 |
+| [stock_boot.img](forge-ready/stock_boot.img?raw=true) | Unpatched boot reference for the listed stock build | 33,554,432 |
+| [mtk-bpf-patcher-release.apk](forge-ready/mtk-bpf-patcher-release.apk?raw=true) | Phone-based boot-image patching tool | See download page |
 
 A matching checksum identifies the saved file. It does not prove device compatibility or provide a trusted signature. Matching stock LK, vbmeta, and other recovery images are not bundled.
 
@@ -98,9 +103,17 @@ Read the chosen project’s release notes and device guidance before downloading
 
 Not if your full original stock build matches the supplied image’s target. Use the matching pre-patched file and [verify its checksum](forge-ready/README.md#verify-your-download). For another identified build, follow the supported own-image path in [boot-patch preparation](docs/BOOT-PATCH.md).
 
-### Can I patch boot.img directly on my phone?
+### Why does Wi-Fi say connected but there is no internet after installing a GSI?
 
-Yes. Install the Android application package (APK), [mtk-bpf-patcher-release.apk](forge-ready/mtk-bpf-patcher-release.apk?raw=true), on your phone. Tap **Select File** and choose your matching stock `boot.img`; the app patches it automatically. You don’t need Python or a terminal script for this patching step.
+Treat that symptom as a networking test result, not proof that one particular file will fix every setup. Test Wi-Fi with mobile data disabled, then test mobile data with Wi-Fi disabled. Record the exact GSI release, original stock build, patched boot filename, and first error. If the build matches the documented target, follow the [boot-patch guide](docs/BOOT-PATCH.md) before reinstalling the GSI.
+
+### What are `BpfNetMapsUtils` and `sCookieTagMap` in a log?
+
+They are useful search terms when a log points to Android’s BPF or network-statistics path. Copy the surrounding error lines and include the complete stock build, GSI release, and test result in a [problem report](https://github.com/MedoX71T/Infinix-X663-GSI-Fixes/issues/new?template=problem.yml). These names alone do not identify a compatible patch and should not be treated as instructions to edit arbitrary files.
+
+### Can I patch `boot.img` directly on my phone?
+
+Yes. Install the Android application package (APK), [mtk-bpf-patcher-release.apk](forge-ready/mtk-bpf-patcher-release.apk?raw=true), on your phone. Tap **Select File** and choose your matching stock `boot.img`; the app patches it automatically. You do not need Python or a terminal script for this patching step.
 
 Follow the [phone-patching instructions](docs/BOOT-PATCH.md#path-b-prepare-your-own-matching-boot-image) to prepare the input and save the output. Copy the completed boot image to your computer before unlocking, then follow the [boot-flashing step](docs/INSTALLATION.md#11-flash-the-full-networking-boot-patch).
 
@@ -139,4 +152,4 @@ Thanks to [R0rt1z2](https://github.com/R0rt1z2) for [mtk-bpf-patcher](https://gi
 
 The repository retains its [MIT license](LICENSE). The APK, linked tools, and original firmware components retain their own licenses and rights. Software is provided as is, without warranty.
 
-Made with love for the X663 community.
+Made for the X663 community.

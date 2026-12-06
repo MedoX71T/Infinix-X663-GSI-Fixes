@@ -1,11 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title description">
-  <title id="title">Forge X663: Beyond the factory build.</title>
-  <desc id="description">Forge X663. Beyond the factory build. GSI installation and networking fixes for Infinix Note 11 (X663).</desc>
+  <title id="title">Forge X663: Infinix Note 11 GSI and networking fixes</title>
+  <desc id="description">Forge X663 for Infinix Note 11 X663. GSI installation guidance and firmware-specific Wi-Fi, mobile-data, and BPF networking fixes.</desc>
   <rect width="1280" height="360" fill="#f3ede3"/>
   <rect x="32" y="32" width="1216" height="296" fill="none" stroke="#d7c8b7" stroke-width="1"/>
   <rect x="72" y="74" width="5" height="224" fill="#94684b"/>
-  <text x="105" y="105" fill="#765944" font-family="DejaVu Sans,Arial,sans-serif" font-size="18" font-weight="600" letter-spacing="3">INFINIX NOTE 11 / X663</text>
-  <text x="101" y="199" fill="#332a23" font-family="DejaVu Sans,Arial,sans-serif" font-size="88" font-weight="700" letter-spacing="-3">FORGE X663</text>
-  <text x="105" y="256" fill="#665345" font-family="DejaVu Sans,Arial,sans-serif" font-size="52" letter-spacing="-0.8">Beyond the factory build.</text>
-  <text x="105" y="294" fill="#765944" font-family="DejaVu Sans,Arial,sans-serif" font-size="19">GSI installation &amp; networking fixes</text>
+
+  <text x="105" y="101" fill="#765944" font-family="DejaVu Sans,Arial,sans-serif" font-size="17" font-weight="600" letter-spacing="2.5">INFINIX NOTE 11 / X663</text>
+  <text x="101" y="190" fill="#332a23" font-family="DejaVu Sans,Arial,sans-serif" font-size="82" font-weight="700" letter-spacing="-3">FORGE X663</text>
+  <text x="105" y="244" fill="#665345" font-family="DejaVu Sans,Arial,sans-serif" font-size="43" letter-spacing="-0.6">Beyond the factory build.</text>
+  <text x="105" y="282" fill="#765944" font-family="DejaVu Sans,Arial,sans-serif" font-size="18">GSI installation · Wi-Fi · mobile data · BPF</text>
+
+  <g transform="translate(914 75)" fill="none" stroke="#94684b" stroke-width="2">
+    <rect x="0" y="0" width="252" height="218" rx="10" fill="#eee3d4" stroke="#d7c8b7"/>
+    <path d="M126 38v78M126 116l-44 42M126 116l44 42" stroke="#94684b"/>
+    <circle cx="126" cy="38" r="15" fill="#f3ede3"/>
+    <circle cx="82" cy="158" r="15" fill="#f3ede3"/>
+    <circle cx="170" cy="158" r="15" fill="#f3ede3"/>
+    <path d="M126 22v-8M126 212v-8M14 109h8M230 109h8" stroke="#d7c8b7"/>
+  </g>
+  <g fill="#332a23" font-family="DejaVu Sans,Arial,sans-serif" text-anchor="middle">
+    <text x="1040" y="121" font-size="18" font-weight="700">X663 PATCH KIT</text>
+    <text x="1040" y="166" font-size="15">GSI</text>
+    <text x="996" y="194" font-size="14">Wi-Fi</text>
+    <text x="1084" y="194" font-size="14">BPF</text>
+    <text x="1040" y="236" fill="#765944" font-size="13">firmware-aware guidance</text>
+    <text x="1040" y="258" fill="#765944" font-size="13">check before flashing</text>
+  </g>
 </svg>
