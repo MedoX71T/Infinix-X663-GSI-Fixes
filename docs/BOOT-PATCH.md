@@ -1,4 +1,4 @@
-# Prepare the BPF networking boot patch
+# Infinix Note 11 X663 Wi-Fi and Mobile Data BPF Boot Patch
 
 Choose a matching pre-patched boot image or patch your own stock `boot.img` automatically on your phone. The Android application package (APK) handles the patching step; this guide then returns you to computer-based flashing.
 

@@ -1,4 +1,4 @@
-# Troubleshoot installation and patch problems
+# Infinix Note 11 X663 GSI Troubleshooting
 
 Find the first failed step, check the phone’s current mode, and keep your matching stock images available. Stop when a command reports `FAILED`; repeating it with another firmware image can make recovery harder.
 

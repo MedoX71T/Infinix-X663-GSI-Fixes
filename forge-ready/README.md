@@ -1,4 +1,4 @@
-# Download Forge X663 images and the phone patcher
+# Download Infinix Note 11 X663 GSI Boot Images and BPF Patcher
 
 Download the pre-patched firmware images or the Android app for patching your own stock `boot.img`. Check your original stock build in the [installation guide](../docs/INSTALLATION.md) before choosing a pre-patched image.
 

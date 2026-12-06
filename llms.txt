@@ -1,0 +1,48 @@
+# Forge X663 — Infinix Note 11 X663 GSI Fixes
+
+> Firmware-aware GSI installation guidance and Wi-Fi, mobile-data, and MediaTek BPF boot-patch troubleshooting for the Infinix Note 11 (X663).
+
+## Project scope
+
+This public repository documents how to install a compatible Android Generic System Image (GSI) on the Infinix Note 11 X663, match the complete original stock-firmware build, prepare a matching boot image, and investigate Wi-Fi or mobile-data problems after a GSI installation.
+
+## Supported stock-firmware reference
+
+The documented pre-patched images target:
+
+`X663-H6915ABCEFGHIO-S-GL-230113V402`
+
+Do not assume that an image for this build is compatible with another stock-firmware build, another device, or every GSI release. Always compare the complete original build number before flashing.
+
+## Primary documentation
+
+- [Main README](README.md): project scope, compatibility limits, official artifacts, and navigation.
+- [GSI installation guide](docs/INSTALLATION.md): numbered installation workflow for a new GSI.
+- [ADB and fastboot setup](docs/ADB-SETUP.md): computer tools, USB debugging, drivers, and authorization.
+- [BPF boot-patch guide](docs/BOOT-PATCH.md): matching boot images, phone-based patching, and applying a patch to an existing GSI.
+- [Troubleshooting guide](docs/TROUBLESHOOTING.md): connection, mode, partition, boot, Wi-Fi, and mobile-data problems.
+- [Image download and verification guide](forge-ready/README.md): official artifacts and SHA-256 verification.
+- [SHA-256 manifest](forge-ready/SHA256SUMS): checksums for repository downloads.
+
+## Important terms
+
+- **GSI:** Generic System Image, an alternative Android system image installed on a Treble-compatible device.
+- **BPF:** Berkeley Packet Filter, part of Android's networking stack.
+- **Boot patch:** a firmware-specific complete boot image used to investigate a MediaTek networking problem.
+- **LK patch:** an optional Little Kernel image for the unlocked-bootloader warning; it does not repair networking.
+- **BpfNetMapsUtils and sCookieTagMap:** log terms that may help identify a BPF or network-statistics path; they are not instructions to edit arbitrary files.
+
+## Official artifacts
+
+The repository documents a pre-patched BPF boot image, an optional LK warning-removal image, a stock boot reference, and an Android BPF patching APK. Read the relevant guide and verify SHA-256 checksums before flashing or installing any file.
+
+## Compatibility and safety
+
+This repository is specific to the Infinix Note 11 X663 and the documented stock-firmware target. Bootloader unlocking and factory reset erase user data. A successful boot patch does not guarantee support for every GSI feature, carrier service, call function, VoLTE configuration, hotspot, camera, encryption mode, or mobile-data setup.
+
+## Project identity
+
+- Name: Forge X663
+- Device: Infinix Note 11 (X663)
+- License: MIT
+- Repository: https://github.com/MedoX71T/Infinix-X663-GSI-Fixes

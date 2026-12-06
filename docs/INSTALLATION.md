@@ -1,4 +1,4 @@
-# Install a GSI on Infinix Note 11 (X663)
+# Infinix Note 11 X663 GSI Installation Guide
 
 Prepare your matching stock firmware, install a Generic System Image (GSI), and apply the networking boot patch. Steps 17–22 cover optional boot-warning removal. Start from step 1 for a new installation; use the separate [existing-GSI boot-patch path](BOOT-PATCH.md#apply-the-patch-to-an-existing-gsi) if Android already boots and networking is your only task.
 

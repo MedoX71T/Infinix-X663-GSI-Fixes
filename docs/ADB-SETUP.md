@@ -1,4 +1,4 @@
-# Set up ADB and fastboot on your computer
+# ADB and Fastboot Setup for Infinix Note 11 X663
 
 Install Google’s platform-tools, enable USB debugging, and confirm that your computer can communicate with the phone. This preparation does not unlock the bootloader, erase data, or flash an image.
 
