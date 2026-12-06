@@ -9,17 +9,15 @@
 ![Forge X663: GSI installation and Wi-Fi, mobile-data, and BPF networking fixes for Infinix Note 11 X663](.github/forge-x663.svg)
 </div>
 
-This repository is a practical **Android GSI installation and networking-fix guide for the Infinix Note 11 (X663)**. It explains how to install a **Generic System Image (GSI)**, match the phone’s original stock firmware, and prepare the firmware-specific boot patch used to investigate **Wi-Fi and mobile-data problems** on supported setups.
+This repository is a practical **GSI installation and networking-fix guide for the Infinix Note 11 (X663)**. It helps you identify the original stock firmware, install an Android **Generic System Image (GSI)**, prepare a matching boot image, and troubleshoot Wi-Fi or mobile-data problems on supported MediaTek setups.
 
-It is written for X663 owners who are searching for terms such as **Infinix Note 11 GSI**, **X663 Android GSI**, **Wi-Fi connected but no internet**, **mobile data not working after installing a GSI**, **MediaTek BPF fix**, or **BPF boot patch**.
+It is useful when an X663 phone boots a GSI but shows symptoms such as **Wi-Fi connected but no internet**, mobile data not working, or Android logs mentioning BPF networking components such as `BpfNetMapsUtils` or `sCookieTagMap`.
 
-**[Start the 22-step GSI installation guide](docs/INSTALLATION.md)** · [Download and verify official images](forge-ready/README.md) · [Troubleshoot a problem](docs/TROUBLESHOOTING.md)
+**[Start the GSI installation guide](docs/INSTALLATION.md)** · [Set up ADB and fastboot](docs/ADB-SETUP.md) · [Prepare the boot patch](docs/BOOT-PATCH.md) · [Download and verify images](forge-ready/README.md) · [Troubleshoot a problem](docs/TROUBLESHOOTING.md)
 
 ## Is this repository for you?
 
-Use this repository if you own an **Infinix Note 11 X663** and want to replace the stock Android system with a compatible GSI, or if a GSI already boots but Wi-Fi or mobile data does not work as expected. The guides assume that you can download files, use a Windows, Linux, or macOS computer, and follow ADB/fastboot commands carefully.
-
-This is not a universal Android flashing guide. The supplied images are tied to the documented stock-firmware build, and a successful boot does not prove that every GSI, carrier feature, camera, hotspot, call, or other device function is supported.
+This repository is for **Infinix Note 11 X663 owners** who want to install a compatible GSI or investigate Wi-Fi and mobile-data problems after installation. It is not a universal Android flashing guide: always match the complete original stock-firmware build before using a pre-patched image.
 
 ## X663 GSI screenshots
 
