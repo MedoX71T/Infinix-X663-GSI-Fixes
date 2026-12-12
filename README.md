@@ -13,7 +13,7 @@ This repository is a practical **GSI installation and networking-fix guide for t
 
 It is useful when an X663 phone boots a GSI but shows symptoms such as **Wi-Fi connected but no internet**, mobile data not working, or Android logs mentioning BPF networking components such as `BpfNetMapsUtils` or `sCookieTagMap`.
 
-**[Start the GSI installation guide](docs/INSTALLATION.md)** · [Set up ADB and fastboot](docs/ADB-SETUP.md) · [Prepare the boot patch](docs/BOOT-PATCH.md) · [Download and verify images](forge-ready/README.md) · [Troubleshoot a problem](docs/TROUBLESHOOTING.md)
+**[Open the Forge X663 website](https://medox71t.github.io/Infinix-X663-GSI-Fixes/)** · [Start the GSI installation guide](docs/INSTALLATION.md) · [Set up ADB and fastboot](docs/ADB-SETUP.md) · [Prepare the boot patch](docs/BOOT-PATCH.md) · [Download and verify images](forge-ready/README.md) · [Troubleshoot a problem](docs/TROUBLESHOOTING.md)
 
 ## Is this repository for you?
 

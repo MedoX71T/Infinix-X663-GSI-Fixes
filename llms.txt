@@ -46,3 +46,4 @@ This repository is specific to the Infinix Note 11 X663 and the documented stock
 - Device: Infinix Note 11 (X663)
 - License: MIT
 - Repository: https://github.com/MedoX71T/Infinix-X663-GSI-Fixes
+- Public site: https://medox71t.github.io/Infinix-X663-GSI-Fixes/

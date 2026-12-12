@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://medox71t.github.io/Infinix-X663-GSI-Fixes/sitemap.xml
