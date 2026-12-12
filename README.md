@@ -6,7 +6,7 @@
 
 [![Device: X663](.github/badges/device.svg)](#match-your-stock-firmware-before-downloading) [![GSI installation guide](.github/badges/gsi.svg)](docs/INSTALLATION.md) [![BPFv2 release](.github/badges/release.svg)](https://github.com/MedoX71T/Infinix-X663-GSI-Fixes/releases/tag/BPFv2) [![MIT repository license](.github/badges/license.svg)](LICENSE)
 
-![Forge X663: GSI installation and Wi-Fi, mobile-data, and BPF networking fixes for Infinix Note 11 X663](.github/forge-x663.svg)
+![Forge X663: GSI installation and Wi-Fi, mobile-data, and BPF networking fixes for Infinix Note 11 X663](.github/forge-x663.png)
 </div>
 
 This repository is a practical **GSI installation and networking-fix guide for the Infinix Note 11 (X663)**. It helps you identify the original stock firmware, install an Android **Generic System Image (GSI)**, prepare a matching boot image, and troubleshoot Wi-Fi or mobile-data problems on supported MediaTek setups.
